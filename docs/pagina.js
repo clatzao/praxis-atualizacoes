@@ -49,7 +49,7 @@ if (acoes && /iPhone|iPad|Macintosh/.test(ua)) {
 
 const mb = (bytes) => `${(bytes / 1048576).toLocaleString('pt-BR', { maximumFractionDigits: bytes > 50e6 ? 0 : 1 })} MB`
 const data = (iso) => new Date(iso).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' })
-const escapar = (t) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+const escapar = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])
 
 fetch(`https://api.github.com/repos/${REPO}/releases?per_page=3`, { headers: { Accept: 'application/vnd.github+json' } })
   .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
@@ -60,7 +60,8 @@ fetch(`https://api.github.com/repos/${REPO}/releases?per_page=3`, { headers: { A
     const apk = arquivo('.apk')
     const exe = arquivo('.exe')
     for (const [tipo, a] of [['android', apk], ['windows', exe]]) {
-      if (!a) continue
+      // Só link de download do próprio repositório (0.34): uma resposta adulterada não troca o arquivo.
+      if (!a || !String(a.browser_download_url).startsWith(`https://github.com/${REPO}/releases/download/`)) continue
       document.querySelectorAll(`[data-baixar="${tipo}"]`).forEach((link) => (link.href = a.browser_download_url))
       document.querySelectorAll(`[data-tamanho="${tipo === 'android' ? 'apk' : 'exe'}"]`).forEach((el) => (el.textContent = mb(a.size)))
     }
