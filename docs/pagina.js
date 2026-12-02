@@ -39,6 +39,13 @@ if (acoes && /Windows NT/.test(ua) && !/Android/.test(ua)) {
   windows.classList.remove('claro')
   android.classList.add('claro')
 }
+// Linux (o Android também se apresenta como Linux).
+if (acoes && /Linux/.test(ua) && !/Android/.test(ua)) {
+  const linux = acoes.querySelector('[data-linux]')
+  acoes.prepend(linux)
+  linux.classList.remove('claro')
+  acoes.querySelector('[data-baixar="android"]')?.classList.add('claro')
+}
 // iPhone, iPad e Mac não têm instalador: a versão do navegador vem primeiro.
 if (acoes && /iPhone|iPad|Macintosh/.test(ua)) {
   const web = acoes.querySelector('[data-web]')
@@ -59,14 +66,14 @@ fetch(`https://api.github.com/repos/${REPO}/releases?per_page=3`, { headers: { A
     const arquivo = (fim) => ultima.assets.find((a) => a.name.endsWith(fim))
     const apk = arquivo('.apk')
     const exe = arquivo('.exe')
-    for (const [tipo, a] of [['android', apk], ['windows', exe]]) {
+    for (const [tipo, a] of [['android', apk], ['windows', exe], ['deb', arquivo('.deb')], ['appimage', arquivo('.AppImage')]]) {
       // Só link de download do próprio repositório (0.34): uma resposta adulterada não troca o arquivo.
       if (!a || !String(a.browser_download_url).startsWith(`https://github.com/${REPO}/releases/download/`)) continue
       document.querySelectorAll(`[data-baixar="${tipo}"]`).forEach((link) => (link.href = a.browser_download_url))
-      document.querySelectorAll(`[data-tamanho="${tipo === 'android' ? 'apk' : 'exe'}"]`).forEach((el) => (el.textContent = mb(a.size)))
+      document.querySelectorAll(`[data-tamanho="${{ android: 'apk', windows: 'exe' }[tipo] ?? tipo}"]`).forEach((el) => (el.textContent = mb(a.size)))
     }
     const versao = document.querySelector('[data-versao]')
-    if (versao) versao.textContent = `Versão ${ultima.name || ultima.tag_name.replace(/^v/, '')}, de ${data(ultima.published_at)}. Android 7 ou mais novo, Windows 10 ou 11, ou direto no navegador.`
+    if (versao) versao.textContent = `Versão ${ultima.name || ultima.tag_name.replace(/^v/, '')}, de ${data(ultima.published_at)}. Android 7 ou mais novo, Windows 10 ou 11, Linux de 64 bits, ou direto no navegador.`
 
     // "O que mudou": cada linha "- ..." do texto da release vira um item.
     const lista = document.querySelector('[data-novidades]')

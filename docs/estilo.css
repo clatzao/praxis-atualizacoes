@@ -121,15 +121,17 @@ a { color: inherit; }
 .materiais .tela-pc { margin-top: clamp(36px, 5vh, 64px); }
 .materiais .cabeca { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 72px; align-items: end; }
 
-/* Como instalar: dois blocos de passos lado a lado. */
+/* Como instalar: dois blocos de passos por linha. */
 .instalar { margin-top: var(--entre-secoes); background: var(--superficie-2); padding: clamp(80px, 12vh, 150px) var(--margem); }
 .instalar h2 { font-size: clamp(40px, 5.6vw, 92px); line-height: 1; letter-spacing: -.045em; font-weight: 800; }
-.passos { margin-top: clamp(40px, 6vh, 72px); display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 3vw, 40px); }
+.passos { margin-top: clamp(40px, 6vh, 72px); display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(20px, 3vw, 40px); }
 .passos > div { background: var(--superficie); border-radius: 24px; padding: clamp(24px, 3vw, 44px); }
 .passos h3 { font-size: 30px; letter-spacing: -.03em; line-height: 1.1; }
 .passos ol { margin-top: 20px; padding-left: 1.2em; display: grid; gap: 12px; }
 .passos ol li::marker { color: var(--tinta-lavanda); font-weight: 700; }
 .passos .botao { margin-top: 28px; }
+.passos .acoes .botao { margin-top: 0; }
+.passos .acoes { margin-top: 28px; }
 .aviso-iphone { margin-top: 28px; max-width: 70ch; }
 
 /* Novidades, lidas da última versão publicada. */

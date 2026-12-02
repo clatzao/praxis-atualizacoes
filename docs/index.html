@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SKOLĒ: app de estudos para Android, Windows e navegador</title>
+<title>SKOLĒ: app de estudos para Android, Windows, Linux e navegador</title>
 <meta name="description" content="Agenda de provas, notas, alarmes por matéria, revisão e um tutor de IA. No celular e no PC, com os mesmos dados. Grátis.">
 <meta name="theme-color" content="#f5f5f3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="SKOLĒ: passe direto com o Téo">
-<meta property="og:description" content="Agenda de provas, notas, alarmes por matéria e um tutor de IA. Android, Windows e navegador, grátis.">
+<meta property="og:description" content="Agenda de provas, notas, alarmes por matéria e um tutor de IA. Android, Windows, Linux e navegador, grátis.">
 <meta property="og:image" content="telas/inicio-pc-claro.webp">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -31,9 +31,10 @@
         <div class="acoes" data-acoes>
           <a class="botao" data-baixar="android" href="https://github.com/clatzao/praxis-atualizacoes/releases/latest"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.6 9.5 19.4 6.3a.4.4 0 0 0-.7-.4l-1.8 3.2a11 11 0 0 0-9.8 0L5.3 5.9a.4.4 0 1 0-.7.4l1.8 3.2A10.4 10.4 0 0 0 1 18h22a10.4 10.4 0 0 0-5.4-8.5ZM7 15.3a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm10 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg>Baixar para Android <small data-tamanho="apk"></small></a>
           <a class="botao claro" data-baixar="windows" href="https://github.com/clatzao/praxis-atualizacoes/releases/latest"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.4 4.5v7H3v-6Zm8.3-1.1L21 3v8.5h-9.7V4.4ZM3 12.5h7.4v7L3 18.5v-6Zm8.3 0H21V21l-9.7-1.4v-7.1Z"/></svg>Baixar para Windows <small data-tamanho="exe"></small></a>
+          <a class="botao claro" data-linux href="#linux"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 10 3 2.5L7 15M13 15h4"/></g></svg>Baixar para Linux</a>
           <a class="botao claro" data-web href="https://praxis-web-tawny.vercel.app/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>Abrir no navegador</a>
         </div>
-        <p class="versao" data-versao>Sempre a versão mais nova. Android 7 ou mais novo, Windows 10 ou 11, ou direto no navegador.</p>
+        <p class="versao" data-versao>Sempre a versão mais nova. Android 7 ou mais novo, Windows 10 ou 11, Linux de 64 bits, ou direto no navegador.</p>
       </div>
     </div>
     <div class="vitrine">
@@ -127,7 +128,20 @@
         </ol>
         <a class="botao" data-baixar="windows" href="https://github.com/clatzao/praxis-atualizacoes/releases/latest">Baixar para Windows <small data-tamanho="exe"></small></a>
       </div>
-      <div class="surge" style="--i:3">
+      <div class="surge" id="linux" style="--i:3">
+        <h3>No PC com Linux</h3>
+        <ol>
+          <li>Ubuntu, Mint, Zorin ou Debian: baixe o .deb, abra e clique em Instalar.</li>
+          <li>Fedora, Arch e outros: baixe o AppImage, abra as propriedades do arquivo, permita executar e dê dois cliques.</li>
+          <li>O SKOLĒ aparece no menu de aplicativos.</li>
+          <li>Entre com a mesma conta do celular: tudo aparece nos dois.</li>
+        </ol>
+        <div class="acoes">
+          <a class="botao" data-baixar="deb" href="https://github.com/clatzao/praxis-atualizacoes/releases/latest">Baixar .deb <small data-tamanho="deb"></small></a>
+          <a class="botao claro" data-baixar="appimage" href="https://github.com/clatzao/praxis-atualizacoes/releases/latest">AppImage <small data-tamanho="appimage"></small></a>
+        </div>
+      </div>
+      <div class="surge" style="--i:4">
         <h3>No navegador</h3>
         <ol>
           <li>Abra o SKOLĒ no navegador, em qualquer computador, iPhone ou Mac.</li>
@@ -173,7 +187,7 @@
       <details class="surge"><summary>Onde ficam os meus dados?</summary><p>Na sua conta, sincronizados entre o celular e o PC. Os arquivos ficam no seu Google Drive, só nas pastas que o SKOLĒ cria. O que você manda para o Téo passa por provedores de IA; no plano gratuito do Gemini, o Google pode usar esse conteúdo para melhorar os modelos.</p></details>
       <details class="surge"><summary>Funciona sem internet?</summary><p>O app instalado funciona. Ele abre com o que está no aparelho e o que você mudar sem internet é enviado quando a conexão volta. O Téo, o Google Drive e a versão do navegador precisam de internet.</p></details>
       <details class="surge"><summary>Por que o Windows avisa "editor desconhecido"?</summary><p>Porque o instalador não tem certificado pago. É só clicar em "Mais informações" e depois em "Executar assim mesmo".</p></details>
-      <details class="surge"><summary>Como eu atualizo?</summary><p>Não precisa fazer nada: no PC, a versão nova baixa sozinha; no celular, o SKOLĒ avisa e instala pelo próprio app.</p></details>
+      <details class="surge"><summary>Como eu atualizo?</summary><p>Não precisa fazer nada: no PC, a versão nova baixa sozinha (no Linux com .deb, o sistema pede a sua senha para instalar); no celular, o SKOLĒ avisa e instala pelo próprio app.</p></details>
       <details class="surge"><summary>O celular diz "app não instalado". E agora?</summary><p>Acontece com quem tem uma versão anterior à 0.24.0, que tinha outra assinatura. Abra o app antigo com internet para ele sincronizar, desinstale e instale de novo por esta página. Tudo volta quando você entrar na conta; só o tema, o widget e as permissões precisam ser configurados outra vez.</p></details>
       <details class="surge"><summary>Por que SKOLĒ?</summary><p>Skolē (σχολή) é a palavra grega de onde veio "escola". Curiosamente, queria dizer "tempo livre": o tempo que a pessoa tinha para estudar. Fala-se "escolê". Até a versão 0.28 o app se chamava PRAXIS; é o mesmo app, com a mesma conta e os mesmos dados.</p></details>
       <details class="surge"><summary>Tem para iPhone ou Mac?</summary><p>Tem a versão do navegador, que abre em qualquer aparelho com a mesma conta. Só os alarmes e lembretes não tocam nela.</p></details>

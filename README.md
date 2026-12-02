@@ -8,6 +8,7 @@ Assistente pessoal de estudos para Android e PC, com os mesmos dados nos dois.
 
 - **PC (Windows):** [baixar Skole-Setup-0.37.0.exe](https://github.com/clatzao/praxis-atualizacoes/releases/download/v0.37.0/Skole-Setup-0.37.0.exe)
   O Windows pode avisar "editor desconhecido": clique em "Mais informações" > "Executar assim mesmo".
+- **PC (Linux):** [AppImage](https://github.com/clatzao/praxis-atualizacoes/releases/download/v0.37.0/Skole-0.37.0.AppImage) ou [.deb](https://github.com/clatzao/praxis-atualizacoes/releases/download/v0.37.0/Skole-0.37.0.deb) (Ubuntu, Mint, Debian)
 - **Celular (Android):** [baixar Skole-0.37.0.apk](https://github.com/clatzao/praxis-atualizacoes/releases/download/v0.37.0/Skole-0.37.0.apk)
   Abra o arquivo no celular e permita "instalar apps desconhecidos" quando o Android pedir.
 
