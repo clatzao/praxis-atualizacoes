@@ -4,12 +4,12 @@ Assistente pessoal de estudos para Android e PC, com os mesmos dados nos dois.
 
 **Página de download:** https://clatzao.github.io/praxis-atualizacoes/ (os botões já apontam para a versão mais nova)
 
-## Instalar (versão 0.44.0)
+## Instalar (versão 0.45.0)
 
-- **PC (Windows):** [baixar Skole-Setup-0.44.0.exe](https://github.com/clatzao/praxis-atualizacoes/releases/download/v0.44.0/Skole-Setup-0.44.0.exe)
+- **PC (Windows):** [baixar Skole-Setup-0.45.0.exe](https://github.com/clatzao/praxis-atualizacoes/releases/download/v0.45.0/Skole-Setup-0.45.0.exe)
   O Windows pode avisar "editor desconhecido": clique em "Mais informações" > "Executar assim mesmo".
-- **PC (Linux):** [AppImage](https://github.com/clatzao/praxis-atualizacoes/releases/download/v0.44.0/Skole-0.44.0.AppImage) ou [.deb](https://github.com/clatzao/praxis-atualizacoes/releases/download/v0.44.0/Skole-0.44.0.deb) (Ubuntu, Mint, Debian)
-- **Celular (Android):** [baixar Skole-0.44.0.apk](https://github.com/clatzao/praxis-atualizacoes/releases/download/v0.44.0/Skole-0.44.0.apk)
+- **PC (Linux):** [AppImage](https://github.com/clatzao/praxis-atualizacoes/releases/download/v0.45.0/Skole-0.45.0.AppImage) ou [.deb](https://github.com/clatzao/praxis-atualizacoes/releases/download/v0.45.0/Skole-0.45.0.deb) (Ubuntu, Mint, Debian)
+- **Celular (Android):** [baixar Skole-0.45.0.apk](https://github.com/clatzao/praxis-atualizacoes/releases/download/v0.45.0/Skole-0.45.0.apk)
   Abra o arquivo no celular e permita "instalar apps desconhecidos" quando o Android pedir.
 
 Depois de instalado, o SKOLĒ se atualiza sozinho. Crie sua conta na primeira tela.
